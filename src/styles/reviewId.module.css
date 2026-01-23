@@ -1,0 +1,65 @@
+.main {
+  background-color: #efeeee;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.reviewDiv {
+  background-color: #efeeee;
+  display: flex;
+  flex-direction: column;
+  border-radius: 40px;
+  padding: 20px 35px 30px 35px;
+  box-shadow:
+    13px 13px 20px #cbcaca,
+    -13px -13px 20px #fff;
+  width: 80%;
+  height: 100%;
+  justify-self: center;
+}
+
+.titleAndAuthor {
+  padding: 20px 10px 20px 15px;
+  margin-bottom: 30px;
+  border-radius: 25px;
+  box-shadow:
+    8px 8px 8px #cbcaca,
+    -8px -8px 8px #fff;
+  font-weight: 600;
+  color: #515151;
+  font-size: var(--fs-500);
+}
+.reviewInfo {
+  padding: 20px 10px 20px 15px;
+  margin-bottom: 30px;
+  border-radius: 25px;
+  box-shadow:
+    inset 8px 8px 8px #8bb38f,
+    inset -8px -8px 8px #bbf2c1;
+  background-color: #a3d2a8;
+}
+
+.starDiv {
+  margin-top: auto;
+}
+
+.commentDiv {
+  padding: 20px 10px 20px 15px;
+  margin-bottom: 15px;
+  border-radius: 25px;
+  box-shadow:
+    inset 8px 8px 8px #8bb38f,
+    inset -8px -8px 8px #bbf2c1;
+  background-color: #a3d2a8;
+}
+
+.commentForm {
+  margin: 30px 0 20px 0;
+}
+
+@media (min-width: 1440px) {
+  .postSection {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 50px;
+  }
+}

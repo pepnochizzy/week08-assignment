@@ -1,0 +1,32 @@
+.input {
+  padding: 10px 10px 10px 10px;
+  border-radius: 15px;
+  box-shadow:
+    inset 8px 8px 8px #cbcaca,
+    inset -8px -8px 8px #fff;
+}
+
+.label {
+  padding: 5px 10px 5px 10px;
+  font-weight: 600;
+  color: #686868;
+}
+
+.button {
+  width: 80px;
+  margin-left: 35px;
+  padding: 10px 10px 10px 10px;
+  border-radius: 15px;
+  box-shadow:
+    8px 8px 8px #cbcaca,
+    -8px -8px 8px #fff;
+  color: #686868;
+  font-weight: 600;
+}
+
+.button:hover {
+  box-shadow:
+    inset 8px 8px 8px #cbcaca,
+    inset -8px -8px 8px #fff;
+  cursor: pointer;
+}

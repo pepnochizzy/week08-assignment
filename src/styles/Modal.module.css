@@ -1,0 +1,48 @@
+.dialog {
+  padding: 30px 30px 30px 30px;
+  position: fixed;
+  height: fit-content;
+  align-self: center;
+  justify-self: center;
+  border-radius: 30px;
+  background-color: #efeeee;
+  font-family: sans-serif;
+}
+
+.closeButton {
+  width: fit-content;
+  padding: 10px 10px 10px 10px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow:
+    6px 6px 6px #cbcaca,
+    -6px -6px 6px #fff;
+  color: #515151;
+  cursor: pointer;
+}
+
+.closeButton:hover {
+  box-shadow:
+    inset 6px 6px 6px #cbcaca,
+    inset -6px -6px 6px #fff;
+  color: #a3d2a8;
+}
+
+.deleteButton {
+  width: fit-content;
+  padding: 10px 10px 10px 10px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow:
+    6px 6px 6px #cbcaca,
+    -6px -6px 6px #fff;
+  color: #515151;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  box-shadow:
+    inset 6px 6px 6px #cbcaca,
+    inset -6px -6px 6px #fff;
+  color: #d03d3d;
+}

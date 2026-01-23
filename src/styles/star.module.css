@@ -1,0 +1,9 @@
+.starContainer {
+  display: flex;
+  width: fit-content;
+  padding: 20px 10px 20px 15px;
+  box-shadow:
+    3px 3px 8px #cbcaca,
+    -3px -3px 8px #fff;
+  border-radius: 20px;
+}
