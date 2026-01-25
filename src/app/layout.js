@@ -1,5 +1,6 @@
 import { Baloo_Thambi_2 } from "next/font/google";
 import "./globals.css";
+import NavBar from "@/components/NavBar";
 
 const Baloo = Baloo_Thambi_2({
   subsets: ["latin"],
@@ -14,7 +15,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${Baloo.className}`}>{children}</body>
+      <body className={`${Baloo.className}`}>
+        <NavBar />
+        {children}
+      </body>
     </html>
   );
 }

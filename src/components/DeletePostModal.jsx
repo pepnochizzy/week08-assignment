@@ -35,6 +35,7 @@ export default function DeletePostModal({ id, onClose, reviewId }) {
           <button onClick={handleClick} className={modalStyles.deleteButton}>
             delete
           </button>
+
           <button onClick={handleClose} className={modalStyles.closeButton}>
             Go back
           </button>

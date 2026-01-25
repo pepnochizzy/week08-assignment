@@ -1,9 +1,15 @@
+:root {
+  margin-bottom: 30px;
+}
+
 .input {
+  width: 100%;
   padding: 10px 10px 10px 10px;
   border-radius: 15px;
   box-shadow:
     inset 8px 8px 8px #cbcaca,
     inset -8px -8px 8px #fff;
+  color: #686868;
 }
 
 .label {
@@ -12,16 +18,27 @@
   color: #686868;
 }
 
-.button {
-  width: 80px;
-  margin-left: 35px;
+.textArea {
+  width: 100%;
   padding: 10px 10px 10px 10px;
+  border-radius: 15px;
+  box-shadow:
+    inset 8px 8px 8px #cbcaca,
+    inset -8px -8px 8px #fff;
+  color: #686868;
+}
+
+.button {
+  height: 60px;
+  width: 8vw;
   border-radius: 15px;
   box-shadow:
     8px 8px 8px #cbcaca,
     -8px -8px 8px #fff;
   color: #686868;
   font-weight: 600;
+  margin: 20px 0 10px 25px;
+  align-self: center;
 }
 
 .button:hover {
@@ -29,4 +46,33 @@
     inset 8px 8px 8px #cbcaca,
     inset -8px -8px 8px #fff;
   cursor: pointer;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  justify-content: space-between;
+  box-shadow:
+    inset 8px 8px 8px #cbcaca,
+    inset -8px -8px 8px #fff;
+  padding: 10px 10px 10px 10px;
+  border-radius: 20px;
+}
+
+@media (min-width: 1440px) {
+  .container {
+    flex-direction: row;
+    box-shadow: none;
+  }
+  .input {
+    width: 25vw;
+  }
+  .textArea {
+    width: 25vw;
+  }
+  :root {
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
 }

@@ -1,0 +1,72 @@
+.container {
+  font-size: var(--fs-500);
+  font-weight: 500;
+  border-radius: 40px;
+  padding: 20px 35px 30px 35px;
+  box-shadow:
+    13px 13px 20px #cbcaca,
+    -13px -13px 20px #fff;
+  width: 80%;
+  margin-bottom: 30px;
+  justify-self: center;
+  justify-items: center;
+}
+
+.homePageSection {
+  margin-top: 90px;
+  margin-bottom: 20px;
+}
+
+.titleContainer {
+  width: 60%;
+  padding: 50px 20px 50px 20px;
+  justify-self: center;
+  align-self: center;
+  border-radius: 25px;
+  box-shadow:
+    8px 8px 8px #cbcaca,
+    -8px -8px 8px #fff;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  text-align: center;
+}
+
+.span {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: #a3d2a8;
+}
+
+.text {
+  font-weight: 600;
+  font-size: var(--fs-600);
+  color: #515151;
+}
+
+.p {
+  color: #515151;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  text-align: center;
+  font-size: var(--fs-600);
+  font-weight: 500;
+}
+
+@media (min-width: 1440px) {
+  .homePageSection {
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    width: 90vw;
+    justify-self: center;
+    align-self: center;
+    justify-content: center;
+    border-radius: 25px;
+    box-shadow:
+      inset 8px 8px 8px #cbcaca,
+      inset -8px -8px 8px #fff;
+  }
+}

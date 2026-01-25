@@ -57,6 +57,27 @@
   margin: 30px 0 20px 0;
 }
 
+.editButton {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    6px 6px 6px #8bb38f,
+    -6px -6px 6px #bbf2c1;
+  align-self: flex-end;
+  cursor: pointer;
+  color: #515151;
+}
+
+.editButton:hover {
+  box-shadow:
+    inset 6px 6px 6px #8bb38f,
+    inset -6px -6px 6px #bbf2c1;
+}
+
 @media (min-width: 1440px) {
   .postSection {
     grid-template-columns: repeat(3, 1fr);

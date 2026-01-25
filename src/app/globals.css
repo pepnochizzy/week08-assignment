@@ -7,13 +7,14 @@
 
 html {
   min-height: 100vh;
+  background-color: #efeeee;
 }
 
 :root {
   --background: #efeeee;
   --foreground: #171717;
-  --fs-xl: clamp(2rem, 2vw + 1rem, 8rem);
-  --fs-600: 2rem;
+  --fs-xl: clamp(2rem, 6vw + 1rem, 8rem);
+  --fs-600: 1.8rem;
   --fs-500: 1rem;
   --fs-400: 0.8rem;
 }

@@ -1,6 +1,7 @@
 import { db } from "@/utils/dbConnection";
 import { revalidatePath } from "next/cache";
 import commentStyles from "../styles/commentForm.module.css";
+import { redirect } from "next/navigation";
 
 export default function CommentForm({ reviewId }) {
   async function handleSubmit(rawFormData) {
@@ -19,33 +20,42 @@ export default function CommentForm({ reviewId }) {
       [formValues.username, formValues.comment, formValues.review_id],
     );
     revalidatePath(`/reviews/${reviewId}`);
+    redirect(`/reviews/${reviewId}`);
   }
 
   return (
     <form action={handleSubmit}>
-      <label htmlFor="username" className={commentStyles.label}>
-        Username:
-      </label>
-      <input
-        name="username"
-        type="text"
-        maxLength={50}
-        required
-        className={commentStyles.input}
-      ></input>
+      <div className={commentStyles.container}>
+        <p className="font-bold text-[#a3d2a8] pb-4 text-center">
+          Comment Section
+        </p>
+        <div className="flex pb-4">
+          <label htmlFor="username" className={commentStyles.label}>
+            Username:
+          </label>
+          <input
+            name="username"
+            type="text"
+            maxLength={50}
+            required
+            className={commentStyles.input}
+          />
+        </div>
+        <div className="flex">
+          <label htmlFor="comment" className={commentStyles.label}>
+            Comment:
+          </label>
+          <textarea
+            name="comment"
+            type="text"
+            placeholder="Share some thoughts"
+            required
+            className={commentStyles.textArea}
+          />
+        </div>
 
-      <label htmlFor="comment" className={commentStyles.label}>
-        Comment:
-      </label>
-      <input
-        name="comment"
-        type="text"
-        placeholder="Share some thoughts"
-        required
-        className={commentStyles.input}
-      ></input>
-
-      <button className={commentStyles.button}>Post</button>
+        <button className={commentStyles.button}>Post</button>
+      </div>
     </form>
   );
 }

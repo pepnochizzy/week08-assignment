@@ -7,6 +7,8 @@ import { db } from "@/utils/dbConnection";
 import reviewStyles from "../../../styles/reviewId.module.css";
 import CommentForm from "@/components/CommentForm";
 import DeletePostButton from "@/components/DeleteButton";
+import Link from "next/link";
+import { Pencil } from "lucide-react";
 
 export default async function reviewsId({ params }) {
   const { reviewId } = await params;
@@ -41,17 +43,25 @@ export default async function reviewsId({ params }) {
         </div>
 
         <div className={reviewStyles.commentForm}>
-          <p className="font-bold text-[#686868] pb-4">Comment Section</p>
           <CommentForm reviewId={reviewId} />
         </div>
         {rows.map((comments) => {
           return (
             <div className={reviewStyles.commentDiv} key={comments.id}>
               <div className="flex place-content-between pr-5">
-                <p className="font-semibold">{comments.username}</p>
-                <DeletePostButton id={comments.id} reviewId={reviewId} />
+                <p className="font-semibold text-[#515151]">
+                  {comments.username}
+                </p>
+                <div className="flex flex-row">
+                  <Link
+                    href={`/reviews/${reviewId}/${comments.id}`}
+                    className={reviewStyles.editButton}
+                  >
+                    <Pencil />
+                  </Link>
+                  <DeletePostButton id={comments.id} reviewId={reviewId} />
+                </div>
               </div>
-
               <p>{comments.comment}</p>
             </div>
           );

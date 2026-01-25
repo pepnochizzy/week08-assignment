@@ -1,0 +1,20 @@
+.deleteButton {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    6px 6px 6px #8bb38f,
+    -6px -6px 6px #bbf2c1;
+  align-self: flex-end;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.deleteButton:hover {
+  box-shadow:
+    inset 6px 6px 6px #8bb38f,
+    inset -6px -6px 6px #bbf2c1;
+}
